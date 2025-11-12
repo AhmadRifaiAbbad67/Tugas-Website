@@ -1,0 +1,127 @@
+/* ===== PAYMENT PAGE (SAMA GAYA DENGAN HALAMAN LAIN) ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #fff8cc;
+  font-family: 'Poppins', sans-serif;
+
+  /* 🐾 Gambar background */
+  background-image: url("kok.jpg"); /* pastikan nama file sesuai */
+  background-repeat: repeat;    /* ulangi di seluruh layar */
+  background-position: top left; /* mulai dari kiri atas */
+  background-size: 500px 500px; /* setiap pola 200x200px — ubah sesuai kebutuhan */
+  background-color: #f4e1b2;    /* warna dasar */
+}
+
+.payment-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* tengah vertikal */
+  align-items: center;     /* tengah horizontal */
+  height: 100vh;
+}
+
+.payment-title {
+  background-color: #e67900;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  width: 320px;
+  border-radius: 4px;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.payment-title i {
+  margin-right: 8px;
+}
+
+.payment-box {
+  background-color: #e67900;
+  padding: 30px 40px;
+  border-radius: 10px;
+  color: white;
+  width: 550px;
+  border: 3px solid #007bff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.payment-header {
+  text-align: center;
+  border-bottom: 2px solid #007bff;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.payment-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.payment-header p {
+  margin-top: 5px;
+  color: #ffe5b4;
+  font-size: 14px;
+}
+
+.payment-form label {
+  display: block;
+  font-weight: 500;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.payment-form input,
+.payment-form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 4px;
+  background: #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.payment-form button {
+  margin-top: 20px;
+  background-color: black;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.payment-form button:hover {
+  background-color: #333;
+}
+
+.btn-link {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-link:hover {
+  background-color: #333;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .payment-box {
+    width: 90%;
+    padding: 25px;
+  }
+  .payment-title {
+    width: 80%;
+  }
+}

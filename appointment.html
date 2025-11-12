@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointment | VetCare Management</title>
+  <link rel="stylesheet" href="appointmentcss.css" />
+  <script src="https://kit.fontawesome.com/a2e0e9b6a4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="appointment-container">
+    <div class="appointment-title">
+      <i class="fa-solid fa-calendar-check"></i> Appointment
+    </div>
+
+    <div class="appointment-box">
+      <div class="appointment-header">
+        <h2>Atur Jadwal Kunjungan</h2>
+        <p>Isi formulir berikut untuk membuat janji temu hewan peliharaan Anda</p>
+      </div>
+
+      <form class="appointment-form">
+        <label for="owner">Nama Pemilik</label>
+        <input type="text" id="owner" placeholder="Masukkan nama pemilik" required />
+
+        <label for="pet">Nama Hewan</label>
+        <input type="text" id="pet" placeholder="Masukkan nama hewan" required />
+
+        <label for="type">Jenis Hewan</label>
+        <select id="type" required>
+          <option value="">Pilih jenis hewan</option>
+          <option value="anjing">Anjing</option>
+          <option value="kucing">Kucing</option>
+          <option value="kelinci">Kelinci</option>
+          <option value="lainnya">Lainnya</option>
+        </select>
+
+        <label for="date">Tanggal Kunjungan</label>
+        <input type="date" id="date" required />
+
+        <label for="time">Waktu Kunjungan</label>
+        <input type="time" id="time" required />
+
+        <label for="reason">Alasan Kunjungan</label>
+        <textarea id="reason" placeholder="Contoh: Pemeriksaan rutin, vaksin, sakit, dll." required></textarea>
+
+        <button type="submit">Buat Janji</button>
+        <a href="dashboard.html" class="btn-link">Kembali</a>
+
+        <script>
+  const form = document.querySelector('.appointment-form');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault(); // supaya tidak reload halaman default form
+    alert('✅ Appointment berhasil dibuat! Kami akan segera mengonfirmasi jadwal Anda.');
+    window.location.href = "appointment.html"; // redirect ke dashboard setelah submit
+  });
+</script>
+
+      </form>
+    </div>
+  </div>
+</body>
+</html>

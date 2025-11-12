@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff8cc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  /* 🐾 Gambar background */
+  background-image: url("kok.jpg"); /* pastikan nama file sesuai */
+  background-repeat: repeat;    /* ulangi di seluruh layar */
+  background-position: top left; /* mulai dari kiri atas */
+  background-size: 500px 500px; /* setiap pola 200x200px — ubah sesuai kebutuhan */
+  background-color: #f4e1b2;    /* warna dasar */
+}
+
+.management-container {
+  text-align: center;
+  background-color: #e67900;
+  padding: 40px 60px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+  color: white;
+  border: 3px solid #007bff;
+}
+
+.management-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contact-box p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #ffe5b4;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.icon {
+  font-size: 35px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.icon.instagram:hover {
+  color: #e1306c;
+}
+.icon.whatsapp:hover {
+  color: #25D366;
+}
+.icon.email:hover {
+  color: #ffdd55;
+}
+.icon.phone:hover {
+  color: #00aaff;
+}
+
+.btn-link {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-link:hover {
+  background-color: #333;
+}

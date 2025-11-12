@@ -1,0 +1,128 @@
+/* ===== APPOINTMENT PAGE ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #fff8cc;
+  font-family: 'Poppins', sans-serif;
+
+  /* 🐾 Gambar background */
+  background-image: url("kok.jpg"); /* pastikan nama file sesuai */
+  background-repeat: repeat;    /* ulangi di seluruh layar */
+  background-position: top left; /* mulai dari kiri atas */
+  background-size: 500px 500px; /* setiap pola 200x200px — ubah sesuai kebutuhan */
+  background-color: #f4e1b2;    /* warna dasar */
+}
+
+.appointment-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.appointment-title {
+  background-color: #e67900;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px 20px;
+  width: 320px;
+  border-radius: 5px;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.appointment-title i {
+  margin-right: 8px;
+}
+
+.appointment-box {
+  background-color: #e67900;
+  padding: 30px 40px;
+  border-radius: 10px;
+  color: white;
+  width: 550px;
+  border: 3px solid #007bff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.appointment-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.appointment-header p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #ffe5b4;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.appointment-form label {
+  display: block;
+  font-weight: 500;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 4px;
+  background: #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.appointment-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.appointment-form button {
+  margin-top: 20px;
+  background-color: black;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.appointment-form button:hover {
+  background-color: #333;
+}
+
+.btn-link {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-link:hover {
+  background-color: #333;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .appointment-box {
+    width: 90%;
+    padding: 25px;
+  }
+  .appointment-title {
+    width: 80%;
+  }
+}

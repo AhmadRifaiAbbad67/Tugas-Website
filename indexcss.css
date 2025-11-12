@@ -1,0 +1,89 @@
+/* ===== LOGIN PAGE DENGAN BACKGROUND TAPAK KAKI SERAGAM ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+
+  /* 🐾 Gambar background */
+  background-image: url("kok.jpg"); /* pastikan nama file sesuai */
+  background-repeat: repeat;    /* ulangi di seluruh layar */
+  background-position: top left; /* mulai dari kiri atas */
+  background-size: 500px 500px; /* setiap pola 200x200px — ubah sesuai kebutuhan */
+  background-color: #f4e1b2;    /* warna dasar */
+
+  /* Posisi login box */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Kotak login */
+.login-box {
+  background-color: rgba(230, 121, 0, 0.9); /* oranye sedikit transparan */
+  color: white;
+  width: 400px;
+  padding: 30px 40px;
+  border-radius: 10px;
+  border: 3px solid #007bff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  backdrop-filter: blur(4px);
+}
+
+/* Header login */
+.login-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.login-header i {
+  font-size: 22px;
+  color: white;
+}
+
+.login-header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.login-header h2 span {
+  font-weight: 400;
+}
+
+/* Form input */
+.login-form label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 4px;
+  background: #e0e0e0;
+  font-size: 14px;
+}
+
+/* Tombol login */
+.login-form button {
+  margin-top: 20px;
+  width: 100%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #333;
+}

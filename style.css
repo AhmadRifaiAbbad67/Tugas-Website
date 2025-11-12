@@ -1,0 +1,271 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8d6;
+  background-image: url('assets/paws-bg.png');
+  background-repeat: repeat-x;
+  background-position: bottom;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #2f2f2f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.sidebar h3 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #f9b208;
+  font-weight: 600;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.2s;
+  font-size: 15px;
+}
+
+.sidebar a i {
+  width: 20px;
+  text-align: center;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background-color: #f9b208;
+  color: black;
+}
+
+/* Content area */
+.content {
+  flex: 1;
+  padding: 40px;
+  background-color: #fff3b0;
+  background-image: linear-gradient(to bottom, #fff3b0, #fff8d6);
+  overflow-y: auto;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+h1 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+}
+
+/* Button */
+button {
+  background-color: #f9b208;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #ffcc29;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #f9b208;
+  color: black;
+}
+
+/* Payment icons grid */
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.payment-grid div {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 0;
+  }
+  .content {
+    padding: 20px;
+  }
+}
+
+/* ======= GENERAL ======= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8cc;
+  color: #222;
+}
+
+/* ======= SIDEBAR ======= */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background-color: #2f2f2f;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: 15px;
+}
+
+.sidebar h2 {
+  font-size: 16px;
+  margin: 10px 20px;
+  color: white;
+  font-weight: 600;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a i {
+  margin-right: 10px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background-color: #e09b00;
+  color: black;
+}
+
+/* ======= MAIN CONTENT ======= */
+.main-content {
+  margin-left: 240px;
+  background-color: #ffef99;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.header-bar {
+  background-color: #f5c400;
+  padding: 15px 30px;
+}
+
+.header-bar h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.button-area {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.menu-btn {
+  background-color: #000000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.menu-btn:hover {
+  transform: translateY(-2px);
+  background-color: #000000;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  position: absolute;
+  bottom: 10px;
+  left: 260px;
+  font-size: 12px;
+  color: red;
+  font-weight: 500;
+}
+
+/* ======= DASHBOARD BUTTON LINKS ======= */
+.menu-btn {
+  background-color: #d9d9d9;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;  /* supaya tidak ada garis bawah */
+  color: black;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.menu-btn:hover {
+  transform: translateY(-2px);
+  background-color: #cfcfcf;
+}
+

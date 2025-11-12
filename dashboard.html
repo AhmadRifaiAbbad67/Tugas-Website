@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | VetCare Management</title>
+  <link rel="stylesheet" href="dashboardcss.css">
+  <script src="https://kit.fontawesome.com/a2e0e9b6a4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <div class="dashboard-title">
+      <i class="fa-solid fa-house"></i> Dashboard
+    </div>
+
+    <div class="dashboard-box">
+      <div class="dashboard-header">
+        <h2 id="greeting">Selamat Datang, Login!</h2>
+        <p id="date"></p>
+      </div>
+
+      <div class="dashboard-content">
+        <div class="card">
+          <i class="fa-solid fa-paw"></i>
+          <h3>Kunjungan Hari Ini</h3>
+          <p>8 Hewan</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-dog"></i>
+          <h3>Total Hewan Terdaftar</h3>
+          <p>45 Hewan</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-calendar-check"></i>
+          <h3>Janji Aktif</h3>
+          <p>12 Appointment</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-user-doctor"></i>
+          <h3>Dokter Bertugas</h3>
+          <p>3 Dokter</p>
+        </div>
+      </div>
+
+      <a href="pet.html" class="btn-link">Lanjut</a>
+    </div>
+  </div>
+
+  <script>
+    // ===== Greeting sesuai waktu =====
+    const greet = document.getElementById("greeting");
+    const hour = new Date().getHours();
+    if (hour < 11) greet.textContent = "Selamat Pagi, Login!";
+    else if (hour < 15) greet.textContent = "Selamat Siang, Login!";
+    else if (hour < 19) greet.textContent = "Selamat Sore, Login!";
+    else greet.textContent = "Selamat Malam, Login!";
+
+    // ===== Tanggal hari ini =====
+    const dateEl = document.getElementById("date");
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    dateEl.textContent = new Date().toLocaleDateString('id-ID', options);
+  </script>
+</body>
+</html>
